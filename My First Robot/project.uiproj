@@ -1,0 +1,6 @@
+{
+  "Name": "My First Robot",
+  "ProjectType": "Process",
+  "Description": "Open notepad and type hello world",
+  "MainFile": "Main.xaml"
+}
